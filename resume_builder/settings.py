@@ -76,14 +76,13 @@ WSGI_APPLICATION = 'resume_builder.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'resume_builder',
+        'NAME': 'resume',
         'USER': 'root',
-        'PASSWORD': 'Phani@1210',
+        'PASSWORD': 'Tvrm@1998',
         'HOST': 'localhost',
         'PORT': '3306',
     }
 }
-
 
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
